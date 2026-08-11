@@ -1,0 +1,32 @@
+============================================================
+HOUSE PRICE PREDICTION MODEL REPORT
+============================================================
+
+Dataset Size: 545 houses
+Training Set: 436 houses
+Test Set: 109 houses
+
+Model Comparison:
+  Linear Regression — R²: 0.653, RMSE: Rs 1,324,507
+  Random Forest      — R²: 0.611, RMSE: Rs 1,401,497
+
+Best Model Selected: Linear Regression
+
+Top 5 Most Important Features:
+        Feature  Importance
+           area    0.467917
+      bathrooms    0.151526
+airconditioning    0.062718
+        parking    0.057820
+        stories    0.057137
+
+Sample Prediction:
+  New house (6000 sq ft, 3 bed, 2 bath, AC, prime area): Rs 7,539,196
+
+Key Observations:
+  - Area is the strongest predictor (~47% importance)
+  - Linear Regression outperformed Random Forest, likely due to
+    the small dataset size (545 rows) and a roughly linear price-area relationship
+  - Model tends to underestimate prices for high-end/luxury properties,
+    likely due to their scarcity in the training data
+============================================================
